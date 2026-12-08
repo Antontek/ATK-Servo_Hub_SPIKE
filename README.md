@@ -1,4 +1,4 @@
-# ATK 3CH Servo Hub
+# ATK 3CH Servo Hub for LEGO® SPIKE™
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/8cd9e474-3af0-4b89-b8a9-b360e66656a4" />
 
 **RC Servo Motor Control Module — Technical Reference Manual**
@@ -167,3 +167,5 @@ This product currently provides only the Pybricks library and examples.
 | 1.0 | 2026-11-24 | Initial release |
 | 1.1 | 2026-11-29 | Added "Direct Access" section |
 | 1.2 | 2026-11-29 | Content streamlined |
+
+LEGO® is a trademark of the LEGO Group which does not sponsor, authorize or endorse this project.
