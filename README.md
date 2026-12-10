@@ -1,5 +1,5 @@
 # ATK 3CH Servo Hub for LEGO® SPIKE™
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8cd9e474-3af0-4b89-b8a9-b360e66656a4" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ba3ff139-4753-4c9f-9c81-553f9b9d83d8" />
 
 **RC Servo Motor Control Module — Technical Reference Manual**
 
