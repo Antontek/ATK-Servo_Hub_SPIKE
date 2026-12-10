@@ -67,6 +67,9 @@ Angles outside the range are automatically clamped; invalid channel, type, or pu
 
 ### 5.2 Blocks Functions
 
+<img width="1317" height="801" alt="image" src="https://github.com/user-attachments/assets/f94cc7d5-0201-4a93-a048-c61d5ef9f9c8" />
+
+
 | Function | Corresponding Method |
 |---|---|
 | `servo_init(servo_type=180)` | Initialization; must be called first |
