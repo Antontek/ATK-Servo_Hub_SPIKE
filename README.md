@@ -21,7 +21,7 @@ ATK Servo Hub lets the Hub directly drive standard PWM servo motors. The module 
 | Parameter | Specification |
 |---|---|
 | Voltage | From Hub motor port, battert voltage (6-9v)  |
-| Current | 700mA cont., 1A peak.  |
+| Current | 700mA cont., 1A peak. (Built-in OCP protection by TI eFuses)  |
 | Number of Channels | 3 (CH1–CH3) |
 | Servo Types | 180° (default), 270°, 360° |
 | Default Pulse Range | 500–2500 µs |
